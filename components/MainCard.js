@@ -15,7 +15,7 @@ export const MainCard = ({
       <h1 className={styles.location}>
         {city}, {country}
       </h1>
-      <p className={styles.description}>{description}</p>
+      <p className={styles.description}>{description}</p> 
       <Image
         width="300px"
         height="300px"

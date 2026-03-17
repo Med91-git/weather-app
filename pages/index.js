@@ -41,11 +41,11 @@ export const App = () => {
     <div className={styles.wrapper}>
       <MainCard
         city={weatherData.name}
-        country={weatherData.sys.country}
+        country={weatherData.sys.country} 
         description={weatherData.weather[0].description}
         iconName={weatherData.weather[0].icon}
         unitSystem={unitSystem}
-        weatherData={weatherData}
+        weatherData={weatherData} 
       />
       <ContentBox>
         <Header>
